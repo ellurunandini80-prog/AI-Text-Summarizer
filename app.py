@@ -1,7 +1,7 @@
 from google import genai
 import streamlit as st
 
-client = genai.Client(api_key="YOUR_API_KEY")
+client = genai.Client(api_key="AIzaSyAJhWP2uO_KiDd2jHr9ScIHztHSRD4lUbQ")
 
 st.title("🤖 AI Text Summarizer")
 
